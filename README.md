@@ -34,7 +34,7 @@ Total: **366** lines of code across **7** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,423 · **Forks**: 83 · **Open issues**: 21 · **Contributors**: 3
+- **Stars**: 1,422 · **Forks**: 83 · **Open issues**: 21 · **Contributors**: 3
 
 ## Totals (cumulative)
 
@@ -44,12 +44,12 @@ Total: **366** lines of code across **7** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-27 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-29 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 360d | 2025-12-31 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last720d | 2025-01-05 | 0 | 0 | 3 | 0 | 4 | 0 |
+| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-28 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-28 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last180d | 2026-06-30 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 360d | 2026-01-01 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last720d | 2025-01-06 | 0 | 0 | 3 | 0 | 4 | 0 |
 
 ## Release assets
 
@@ -66,4 +66,4 @@ Install metadata for wut lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T07:04:49Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:53:10Z._
